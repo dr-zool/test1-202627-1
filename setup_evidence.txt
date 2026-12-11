@@ -1,0 +1,33 @@
+SMJE 4383 Lab Test 1 - Setup Evidence
+Name   :
+Matric :
+
+==================================================
+Q1(a) Virtual environment created and activated
+==================================================
+Command(s):
+
+Output (must show the Python executable is inside .venv):
+
+
+==================================================
+Q1(b) pytest installed, version checked, requirements.txt generated
+==================================================
+Command(s):
+
+Output:
+
+
+==================================================
+Q1(c) Operating system and risk of system-wide packages (30-60 words)
+==================================================
+Operating system:
+
+Explanation:
+
+
+==================================================
+Q2(b) Final result of: python -m pytest -q
+==================================================
+Output:
+

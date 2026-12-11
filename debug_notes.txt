@@ -1,0 +1,12 @@
+SMJE 4383 Lab Test 1 - Debug Notes (Q2c)
+Name   :
+Matric :
+
+Explain TWO distinct defects in the ORIGINAL sensor_stats.py and the
+corresponding corrections (70 words maximum in total).
+
+Defect 1:
+Correction 1:
+
+Defect 2:
+Correction 2:
